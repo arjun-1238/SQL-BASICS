@@ -1,0 +1,39 @@
+DAY 1 – SQL BASICS PRACTICE QUESTIONS
+
+
+Q1. Create a database named `company_db`.
+
+Q2. Create a database named `hospital_db`.
+
+Q3. Display all the databases available in MySQL.
+
+Q4. Select the `company_db` database for use.
+
+Q5. Create a table named `employees` with the following columns:
+
+employee_id    INT (Primary Key)
+employee_name  VARCHAR(50)
+age            INT
+department     VARCHAR(50)
+salary         INT
+
+
+Q6. Create a table named `products` with the following columns:
+
+product_id     INT (Primary Key)
+product_name   VARCHAR(100)
+category       VARCHAR(50)
+price          INT
+
+Q7. Display the structure of the `employees` table.
+
+Q8. Display all tables available in the current database.
+
+Q9. Create a table named `courses` with the following columns:
+
+Course_id      INT (Primary Key)
+course_name    VARCHAR(100)
+duration       INT
+fees           INT
+
+Q10. Display the structure of the `courses` table.
